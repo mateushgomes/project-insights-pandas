@@ -1,0 +1,9 @@
+id_projeto,nome_projeto,gerente,departamento,orcamento,gasto_atual,status,prazo_dias
+1,Automacao de Relatorios,Mateus,TI,15000,12000,Concluido,30
+2,Migracao de Servidor,Ana Silva,TI,45000,48000,Em Andamento,60
+3,Dashboard de Vendas,Mateus,Comercial,20000,8500,Em Andamento,45
+4,Treinamento de Equipe,Carlos Lima,RH,8000,8000,Concluido,15
+5,Portal do Cliente,Ana Silva,TI,35000,42000,Atrasado,90
+6,Otimizacao de Processos,Mateus,Operacoes,25000,15000,Em Andamento,40
+7,Campanha de Marketing,Julia Costa,Marketing,12000,14000,Atrasado,20
+8,Auditoria Interna,Carlos Lima,Financas,10000,3000,Planejado,30
